@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<ipkg>
+  <package>
+    <name>enigma2-plugin-extensions-iptvwebplayer</name>
+    <version>1.0</version>
+    <description>IPTV Web Player - HLS-Webplayer für Enigma2-Streams im Browser</description>
+    <architecture>all</architecture>
+  </package>
+</ipkg>
